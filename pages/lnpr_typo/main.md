@@ -108,6 +108,13 @@ d.cov()
 |p.192 式(8.34)|\\(\approx \hat{m} +\\) \\(\Longrightarrow\\) \\(\approx \boldsymbol{h}(\hat{m}) + \\)|[2255067t-rgb](https://github.com/2255067t-rgb)さんの[スライドへのプルリク](https://github.com/ryuichiueda/LNPR_SLIDES/pull/29) |油断しました（コードにはたぶん無関係のところです）|
 |p.192 式(8.47)|\\(- \hat{m} -\\)（2箇所） \\(\Longrightarrow\\) \\(- \boldsymbol{h}(\hat{m}) - \\)|同上|同上|
 |p.25 セル[9]コード1行目と下の表の値|len(freqs["count"]) \\(\Longrightarrow\\) sum(freqs["count"])|</blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script><blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ただしくはこうです <a href="https://t.co/B3Fwjad7kO">pic.twitter.com/B3Fwjad7kO</a></p>&mdash; 上田隆一 (@ryuichiueda) <a href="https://twitter.com/ryuichiueda/status/2014962550274973890?ref_src=twsrc%5Etfw">January 24, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>|ひどい間違いです・・・|
+
+
+## 第8刷で訂正済み
+
+
+|場所|訂正事項|発見者|一言|
+|:---|:-----|------|:-----|
 |p.254 コード2行目のコメント|KfAgent \\(\Longrightarrow\\) EstimationAgent|上田|コメントなので油断しました。|
 |p.262 2行目|角度と角速度 \\(\Longrightarrow\\) 速度と角速度|<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">写真の10.3.2のヒートマップの後の３行目の文章で「制御指令値の角度と角速度を足す」も「〜速度と角速度を足す」ですかね？（kindle版なんでページ数はわかりません） <a href="https://t.co/ZEgTCJsHWl">pic.twitter.com/ZEgTCJsHWl</a></p>&mdash; sumeragiagito (@sumeragiagito) <a href="https://twitter.com/sumeragiagito/status/1798003548325888370?ref_src=twsrc%5Etfw">June 4, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>|第5刷で訂正したp.91のと同じです🙏|
 |p.321 amdp6.ipynbの102行目| dp.obs_... \\(\Longrightarrow\\) self.obs_... | https://github.com/ryuichiueda/LNPR_BOOK_CODES/issues/6 |一応これでも動きますが、申し訳ないっ！|
