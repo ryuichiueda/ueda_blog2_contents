@@ -11,7 +11,7 @@ Pythonやライブラリ、Jupyterなどの仕様変更によるコードの修�
 
 ### 2026年1月更新分
 
-* [section_sensor/lidar_200.ipynb](https://github.com/ryuichiueda/LNPR_BOOK_CODES/blob/master/section_sensor/lidar_200.ipynb)セル[6]: Pandasで標本分散を計算しているところの引数のddof、整数を指定するように仕様が変更されたようです。（Pandas 2.2.3で確認）
+* [section_sensor/lidar_200.ipynb](https://github.com/ryuichiueda/LNPR_BOOK_CODES/blob/master/section_sensor/lidar_200.ipynb)セル[6]: Pandasで標本分散を計算しているところの引数のddof、<del>整数を指定するように仕様が変更されたようです。</del>最初から整数を指定する仕様だそうです。
 
 ### 2024年6月更新分（8刷までに対応済み）
 
