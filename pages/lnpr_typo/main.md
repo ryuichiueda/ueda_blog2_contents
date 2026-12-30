@@ -105,7 +105,7 @@ d.cov()
 
 |場所|訂正事項|発見者|一言|
 |:---|:-----|------|:-----|
-|p.192 式(8.34)|\\(\approx \hat{m} +\\) \\(\Longrightarrow\\) \\(\approx \boldsymbol{h}(\hat{m}) + \\)|[2255067t-rgb](https://github.com/2255067t-rgb)さんの[スライドへのプルリク](https://github.com/ryuichiueda/LNPR_SLIDES/pull/29) |油断しました（コードにはたぶん無関係のところです）|
+|p.192 式(8.43)|\\(\approx \hat{m} +\\) \\(\Longrightarrow\\) \\(\approx \boldsymbol{h}(\hat{m}) + \\)|[2255067t-rgb](https://github.com/2255067t-rgb)さんの[スライドへのプルリク](https://github.com/ryuichiueda/LNPR_SLIDES/pull/29) |油断しました（コードにはたぶん無関係のところです）|
 |p.192 式(8.47)|\\(- \hat{m} -\\)（2箇所） \\(\Longrightarrow\\) \\(- \boldsymbol{h}(\hat{m}) - \\)|同上|同上|
 |p.25 セル[9]コード1行目と下の表の値|len(freqs["count"]) \\(\Longrightarrow\\) sum(freqs["count"])|</blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script><blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ただしくはこうです <a href="https://t.co/B3Fwjad7kO">pic.twitter.com/B3Fwjad7kO</a></p>&mdash; 上田隆一 (@ryuichiueda) <a href="https://twitter.com/ryuichiueda/status/2014962550274973890?ref_src=twsrc%5Etfw">January 24, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>|ひどい間違いです・・・|
 
